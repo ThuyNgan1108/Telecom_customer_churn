@@ -5,4 +5,9 @@ This project involved analysing telecom customer profile data for a particular q
 # Normalization
 - Create normalised value factors and churn risk factors, to look at high and low value customers and high and low churn risk customers.
 - The normalised value factor looked at how "high value" the customer was by applying a ratio of the charges, tenure and referrals. So, a long term customer with high monthly charges and multiple referrals would achieve a higher score.
-- Normalized rate of variation is calculated from 12 factors using the Navie Bayes algorithm.
+# Project Objectives
+
+- Analyze customer churn patterns across contract types, services, and tenure
+- Compare churn risk between newly joined and existing customers
+- Standardize churn rates to enable fair comparison across customer groups
+- Build a simple, interpretable churn risk scoring framework
