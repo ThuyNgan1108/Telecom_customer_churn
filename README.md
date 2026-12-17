@@ -96,4 +96,5 @@ Python (pandas, NumPy, scikit-learn, matplotlib)
 
 ## Data
 
-Telecom customer churn dataset (7,043 customers, 38 columns), with a data dictionary in `dataset/telecom_data_dictionary.csv`.
+Telecom customer churn dataset (7,043 customers, 38 columns), with a data dictionary in `dataset/telecom_data_churn.csv`.
+
