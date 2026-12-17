@@ -14,9 +14,8 @@ Churn prediction has the same structure as probability-of-default (PD) modelling
 ## Business Questions
 
 1. Which customer characteristics are most associated with churn?
-2. Can a simple, explainable score separate customers who will churn from those who stay?
-3. Which customers should the retention team contact first?
-4. How far can the score be trusted, and where are its weaknesses?
+2. Which customers should the retention team contact first?
+3. How far can the score be trusted, and where are its weaknesses?
 
 ## Approach
 
@@ -79,13 +78,8 @@ The top 10% of customers by score churn at 84.3% (lift 2.97). Contacting the top
 ├── dataset/                    # raw data and data dictionary
 ├── notebooks/
 │   └── churn_analysis.ipynb    # full analysis, with outputs
-├── output/                     # ROC curve + tables for Power BI (customers, factor_levels, decile_lift)
-├── report/
-│   ├── churn_dashboard.pbix    # Power BI dashboard
-│   └── churn_presentation.pptx
-├── requirements.txt
-└── README.md
-```
+├── output/                     # ROC curve 
+
 
 ## How to Run
 
@@ -98,7 +92,7 @@ The notebook locates the `dataset/` folder automatically, whether it is opened f
 
 ## Tools
 
-Python (pandas, NumPy, scikit-learn, matplotlib), Power BI
+Python (pandas, NumPy, scikit-learn, matplotlib)
 
 ## Data
 
